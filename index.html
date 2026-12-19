@@ -17,7 +17,7 @@
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 · weakest: S, a nonprofit split hero; led with the team's award photo and their real event instead of stock */
 /* Hallmark · answered F15 · the homepage story keeps a wider gap because the ribbon line runs through it */
 /* Hallmark · answered F1 · apostrophes stay straight so the team can edit the copy easily */
-/* Hallmark · dismissed 58 · the hero line is the team's own wording, given verbatim for accuracy about PBCC */
+/* Hallmark · dismissed 58 · the hero statement is the team's own wording, given verbatim for accuracy about PBCC */
 /* Hallmark · dismissed F4 · the second hero action is the outlined ghost button, not a filled one */
 :root{color-scheme:light dark;
  --bg:light-dark(#fde8ee,#1d0a12);--paper:light-dark(#fffafb,#2a1019);--petal:light-dark(#f8cbd7,#4a1a2c);
@@ -68,7 +68,8 @@ nav a.give{background:var(--rib);color:var(--on-rib)}
 <section data-view="home">
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,9vw,140px);align-items:center;padding-block:clamp(32px,5vw,72px)}
-.hero .acts{margin-top:24px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hero .acts{margin-top:28px}
 .next{display:flex;gap:16px;align-items:center;margin-top:32px;padding:12px 20px 12px 12px;border-radius:20px;background:var(--paper);border:1px solid var(--line);text-decoration:none;color:var(--ink);max-width:460px}
 .next img{width:60px;height:84px;object-fit:cover;border-radius:12px;flex:none}
 .next b{display:block;font-family:var(--serif);font-weight:400;font-size:20px}
@@ -98,8 +99,8 @@ nav a.give{background:var(--rib);color:var(--on-rib)}
 
 <div class="wrap hero">
  <div>
-  <h1>Students Turning Pink Ribbons into Real Support</h1>
-  <p class="lead">Pink Pathways is a student-led initiative advancing women's health education and raising funds to support the Pennsylvania Breast Cancer Coalition (PBCC).</p>
+  <h1 class="sr">Pink Pathways</h1>
+  <p class="lead">Pink Pathways is a student&#8209;led initiative advancing women's health education and raising funds to support the Pennsylvania Breast Cancer Coalition (PBCC).</p>
   <div class="acts"><a class="btn" href="#donate">Donate</a><a class="btn ghost" href="#events">Upcoming Events</a></div>
   <a class="next" href="#events"><img src="img/ribbon-on-ice.jpg" alt="Ribbon on Ice flyer"><div><b>Ribbon on Ice</b><span>Saturday, January 9, 12 to 2 PM, at The Campus Ice Rink in Downingtown</span></div></a>
  </div>
